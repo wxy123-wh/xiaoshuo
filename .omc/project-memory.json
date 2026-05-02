@@ -1,0 +1,248 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1777713689472,
+  "projectRoot": "D:\\code\\小说",
+  "techStack": {
+    "languages": [],
+    "frameworks": [],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "02_世界观": {
+      "path": "02_世界观",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1777713689437,
+      "keyFiles": [
+        "垂阶之世·世界观总览.md"
+      ]
+    },
+    "03_人物设定": {
+      "path": "03_人物设定",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1777713689437,
+      "keyFiles": []
+    },
+    "04_地理与势力": {
+      "path": "04_地理与势力",
+      "purpose": null,
+      "fileCount": 3,
+      "lastAccessed": 1777713689438,
+      "keyFiles": [
+        "势力邻接与路线账本.md",
+        "地图扩展与地名账本.md",
+        "垂阶阶层账本.md"
+      ]
+    },
+    "05_力量体系": {
+      "path": "05_力量体系",
+      "purpose": null,
+      "fileCount": 3,
+      "lastAccessed": 1777713689438,
+      "keyFiles": [
+        "POWER_LEDGER_固定战力.md",
+        "力量体系与弊端账本.md",
+        "战力阶梯与表现账本.md"
+      ]
+    },
+    "06_事件库": {
+      "path": "06_事件库",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1777713689439,
+      "keyFiles": []
+    },
+    "07_剧情规划": {
+      "path": "07_剧情规划",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1777713689439,
+      "keyFiles": [
+        "三制度之恶与六卷重构.md",
+        "六卷故事全面重构方案.md"
+      ]
+    },
+    "08_索引总览": {
+      "path": "08_索引总览",
+      "purpose": null,
+      "fileCount": 5,
+      "lastAccessed": 1777713689440,
+      "keyFiles": [
+        "小说创作技能对比分析.md",
+        "总整理_时间线_人名_战力体系.md",
+        "故事关联索引.md",
+        "第一卷大纲.md",
+        "设定拆分索引与硬规则.md"
+      ]
+    },
+    "09_章节分析": {
+      "path": "09_章节分析",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1777713689440,
+      "keyFiles": []
+    },
+    "10_工具脚本": {
+      "path": "10_工具脚本",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1777713689440,
+      "keyFiles": [
+        "merge_001_100.py"
+      ]
+    },
+    "99_缓存与临时": {
+      "path": "99_缓存与临时",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1777713689441,
+      "keyFiles": []
+    },
+    "细纲": {
+      "path": "细纲",
+      "purpose": null,
+      "fileCount": 18,
+      "lastAccessed": 1777713689441,
+      "keyFiles": [
+        "卷二产业链清洗100章细纲.md",
+        "卷二产业链清洗100章细纲_基调重写版.md",
+        "卷二第001-010章.md",
+        "卷二第011-020章.md",
+        "卷二第021-030章.md"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "C:\\Users\\wxy\\.claude\\plugins",
+      "accessCount": 4,
+      "lastAccessed": 1777714341075,
+      "type": "directory"
+    },
+    {
+      "path": "C:\\Users\\wxy\\.claude",
+      "accessCount": 4,
+      "lastAccessed": 1777714341134,
+      "type": "directory"
+    },
+    {
+      "path": "C:\\Users\\wxy\\.claude\\settings.json",
+      "accessCount": 3,
+      "lastAccessed": 1777714182189,
+      "type": "file"
+    },
+    {
+      "path": "",
+      "accessCount": 3,
+      "lastAccessed": 1777714487015,
+      "type": "directory"
+    },
+    {
+      "path": "C:\\Users\\wxy\\.claude\\plugins\\known_marketplaces.json",
+      "accessCount": 2,
+      "lastAccessed": 1777714179131,
+      "type": "file"
+    },
+    {
+      "path": "C:\\Users\\wxy\\.claude\\plugins\\installed_plugins.json",
+      "accessCount": 2,
+      "lastAccessed": 1777714210149,
+      "type": "file"
+    },
+    {
+      "path": "C:\\Users\\wxy\\.claude\\plugins\\cache",
+      "accessCount": 2,
+      "lastAccessed": 1777714341111,
+      "type": "directory"
+    },
+    {
+      "path": "细纲",
+      "accessCount": 2,
+      "lastAccessed": 1777716567166,
+      "type": "directory"
+    },
+    {
+      "path": "细纲\\卷三城中处决150章细纲_基调重写版.md",
+      "accessCount": 2,
+      "lastAccessed": 1777716652493,
+      "type": "file"
+    },
+    {
+      "path": "C:\\Users\\wxy\\.claude\\skills",
+      "accessCount": 1,
+      "lastAccessed": 1777713934212,
+      "type": "directory"
+    },
+    {
+      "path": "C:\\Users\\wxy\\.claude\\plugins\\marketplaces",
+      "accessCount": 1,
+      "lastAccessed": 1777714341027,
+      "type": "directory"
+    },
+    {
+      "path": "六卷审判者大纲（整合版）.md",
+      "accessCount": 1,
+      "lastAccessed": 1777714651059,
+      "type": "file"
+    },
+    {
+      "path": "细纲\\卷二产业链清洗100章细纲_基调重写版.md",
+      "accessCount": 1,
+      "lastAccessed": 1777714804480,
+      "type": "file"
+    },
+    {
+      "path": "03_人物设定\\女主\\女主卡.md",
+      "accessCount": 1,
+      "lastAccessed": 1777714836477,
+      "type": "file"
+    },
+    {
+      "path": "03_人物设定\\主角团与配角\\POWER_LEDGER_人物卡.md",
+      "accessCount": 1,
+      "lastAccessed": 1777714836524,
+      "type": "file"
+    },
+    {
+      "path": "02_世界观\\垂阶之世·世界观总览.md",
+      "accessCount": 1,
+      "lastAccessed": 1777714836540,
+      "type": "file"
+    },
+    {
+      "path": "03_人物设定\\主角\\卡列尔男主卡_基调重写版.md",
+      "accessCount": 1,
+      "lastAccessed": 1777714836569,
+      "type": "file"
+    },
+    {
+      "path": "05_力量体系\\战力阶梯与表现账本.md",
+      "accessCount": 1,
+      "lastAccessed": 1777714836591,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}
